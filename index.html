@@ -3,22 +3,39 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Quiz Interactif</title>
+        <title>Quiz Time</title>
         <link rel="stylesheet" href="style.css" />
     </head>
     <body>
         <div class="quiz">
-            <h1>QUIZ TIME !</h1>
+            <div id="game-start">
+                <div class="container">
+                    <h2>Welcome to Quiz Time!</h2>
+                    <input
+                        type="text"
+                        placeholder="Enter your username"
+                        id="username-input"
+                        required
+                    />
+                    <button class="main-btn" id="start-btn">Start</button>
+                </div>
+            </div>
+            <div class="quiz-details">
+                <p>
+                    Question:
+                    <span id="question-number"></span> /
+                    <span id="questions-count"></span>
+                </p>
+                <p>Score: <span id="score"></span></p>
+            </div>
+            <h1>QUIZ TIME!</h1>
             <div class="container">
-                <span id="time"> Time Left: <span>10</span> </span>
+                <span id="time"> Time Left: <span id="timer">10</span> </span>
                 <h2 id="question">QUISTION HERE</h2>
 
-                <div id="options">
-                    <span>quiz 1</span>
-                    <span>quiz 2</span>
-                    <span>quiz 3</span>
-                    <span>quiz 4</span>
-                </div>
+                <div id="options"></div>
+
+                <button id="next-btn">Next</button>
             </div>
         </div>
         <script src="main.js"></script>
